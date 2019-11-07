@@ -1,1 +1,5 @@
-Welcome to the rails-6-action-text wiki!
+```
+[Anzei](http://slamdunk.get0ver.net/anzai/305)
+```
+
+
