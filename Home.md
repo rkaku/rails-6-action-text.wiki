@@ -7,3 +7,5 @@
 [【Rails】APIテストの書き方](https://qiita.com/k-penguin-sato/items/defdb828bd54729272ad)
 
 [Rails + Reactを使った自作アプリで画像データをS3にupload](https://tech.zeals.co.jp/entry/2019/05/21/135544)
+
+[RailsでWEB API入門](https://qiita.com/yyh-gl/items/30bd91c2b33fdfbe49b5)
