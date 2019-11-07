@@ -32,7 +32,7 @@ EXPOSE 3000
 CMD ["rails", "server", "-b", "0.0.0.0"]
 ```
 
-# Docker-compose.yml
+# docker-compose.yml
 
 ```yml
 version: '3'
