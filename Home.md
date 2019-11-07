@@ -11,3 +11,5 @@
 [RailsでWEB API入門](https://qiita.com/yyh-gl/items/30bd91c2b33fdfbe49b5)
 
 [DockerでRuby on Railsの開発をしよう](https://qiita.com/saitoeku3/items/b1aa2ae143624e551aea)
+
+[Ruby on Rails 5 アプリにあとから API 機能（JWT, CORS 対応）を追加する](https://muziyoshiz.hatenablog.com/entry/2017/03/20/213526)
