@@ -55,3 +55,27 @@ services:
     volumes:
       - ./tmp/db:/var/lib/postgresql/data
 ```
+
+docker-compose.build.yml
+
+```yml
+version: '3'
+services:
+  web:
+    build: .
+    command: bash -c "rm -f tmp/pids/server.pid && bundle exec rails s -p 3000 -b '0.0.0.0'"
+    volumes:
+      - .:/app
+    environment:
+      - BUNDLE_PATH=/app/vendor/bundle
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db
+    stdin_open: true
+    tty: true
+  db:
+    image: postgres
+    volumes:
+      - ./tmp/db:/var/lib/postgresql/data
+```
