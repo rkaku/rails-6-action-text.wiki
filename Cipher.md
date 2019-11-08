@@ -6,4 +6,4 @@
 
 [Rubyで楕円曲線の鍵共有(ECDH)と加算](https://techmedia-think.hatenablog.com/entry/2016/12/14/222510)
 
-[[rubyでブロックチェーン] bitcoinのアドレスを作ってみる](https://qiita.com/fursich/items/cd071c53db19720fc750)
+[rubyでブロックチェーン bitcoinのアドレスを作ってみる](https://qiita.com/fursich/items/cd071c53db19720fc750)
