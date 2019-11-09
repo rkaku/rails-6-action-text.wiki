@@ -8,4 +8,4 @@
 
 [rubyでブロックチェーン bitcoinのアドレスを作ってみる](https://qiita.com/fursich/items/cd071c53db19720fc750)
 
-[はじめてのRuby！packメソッドでテンプレート文字列を指定しよう！](https://www.sejuku.net/blog/76098)
+[RubyのCSI多言語化について調べたらpack, unpackについて理解できた話](https://akataworks.hatenadiary.jp/entry/2018/09/25/090000)
