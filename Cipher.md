@@ -11,3 +11,7 @@
 [RubyのCSI多言語化について調べたらpack, unpackについて理解できた話](https://akataworks.hatenadiary.jp/entry/2018/09/25/090000)
 
 [16進数 Hex](https://jumbleat.com/2016/10/14/about_hex/)
+
+[OpenSSL::Digest](https://docs.ruby-lang.org/ja/latest/class/OpenSSL=3a=3aDigest.html)
+
+[OpenSSL::Digest::SHA256](https://docs.ruby-lang.org/ja/latest/class/OpenSSL=3a=3aDigest=3a=3aSHA256.html)
