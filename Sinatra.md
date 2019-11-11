@@ -4,6 +4,9 @@
 
 [sinatraでの最小限のアプリを作る](https://qiita.com/yukihigasi/items/284418046b8aac55d05b)
 
+[【React(TypeScript)&Sinatra】React(TypeScript)からSinatraで作成したAPIを叩く
+](https://qiita.com/masa08/items/182fe689d370d2bcef53)
+
 ```ruby
 post "/api" do
   request.body.rewind  # 既に読まれているときのため
