@@ -7,6 +7,9 @@
 [【React(TypeScript)&Sinatra】React(TypeScript)からSinatraで作成したAPIを叩く
 ](https://qiita.com/masa08/items/182fe689d370d2bcef53)
 
+[CORSまとめ](https://qiita.com/tomoyukilabs/items/81698edd5812ff6acb34
+)
+
 ```ruby
 post "/api" do
   request.body.rewind  # 既に読まれているときのため
