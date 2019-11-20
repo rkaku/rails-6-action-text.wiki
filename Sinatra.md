@@ -6,6 +6,10 @@
 
 [Sinatra rspecでJSON APIをテストするにはどうすればいいですか？](https://codeday.me/jp/qa/20190403/536998.html)
 
+[SinatraのインストールとRspecでテストする](https://48n.jp/blog/2016/04/20/try-sinatra/)
+
+[独自のコントローラクラスを作成している sinatra を rspec でテストする](https://hawksnowlog.blogspot.com/2017/06/sinatra-tests-with-rspec.html)
+
 [sinatraでの最小限のアプリを作る](https://qiita.com/yukihigasi/items/284418046b8aac55d05b)
 
 [【React(TypeScript)&Sinatra】React(TypeScript)からSinatraで作成したAPIを叩く
