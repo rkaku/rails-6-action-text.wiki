@@ -4,6 +4,8 @@
 
 [Sinatra シンプルなJSON API サーバーに手を加える（RSpecでテスト）](https://t-kojima.github.io/2018/06/26/0021-sinatra-simple-json-api-3/)
 
+[Sinatra rspecでJSON APIをテストするにはどうすればいいですか？](https://codeday.me/jp/qa/20190403/536998.html)
+
 [sinatraでの最小限のアプリを作る](https://qiita.com/yukihigasi/items/284418046b8aac55d05b)
 
 [【React(TypeScript)&Sinatra】React(TypeScript)からSinatraで作成したAPIを叩く
