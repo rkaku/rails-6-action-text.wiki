@@ -10,6 +10,11 @@
 [CORSまとめ](https://qiita.com/tomoyukilabs/items/81698edd5812ff6acb34
 )
 
+[SinatraでJSONを受け取る方法](https://qiita.com/genya0407/items/cafd67d91d84c045dd98)
+
+
+
+
 ```ruby
 post "/api" do
   request.body.rewind  # 既に読まれているときのため
